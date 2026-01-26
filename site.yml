@@ -1,0 +1,5 @@
+---
+- import_playbook: playbooks/01_update_os.yml
+- import_playbook: playbooks/02_docker.yml
+- import_playbook: playbooks/03_firewall.yml
+- import_playbook: playbooks/04_secure_ssh.yml

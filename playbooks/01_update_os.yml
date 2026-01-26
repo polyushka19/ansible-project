@@ -1,0 +1,13 @@
+---
+- name: Обновление системы Ubuntu
+  hosts: webservers
+  become: yes
+  tasks:
+    - name: Обновить кэш apt и все пакеты
+      ansible.builtin.apt:
+        update_cache: yes
+        upgrade: dist
+
+    - name: Удалить ненужные пакеты (autoremove)
+      ansible.builtin.apt:
+        autoremove: yes
